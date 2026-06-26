@@ -1,0 +1,23 @@
+# ==========================================================
+# Modified_PCR_v3
+# Python 3.14+
+# ==========================================================
+
+# Core Data Processing
+pandas>=2.3.0
+numpy>=2.3.0
+
+# Parquet Support
+pyarrow>=20.0.0
+
+# Excel Support
+openpyxl>=3.1.5
+
+# Terminal Output
+rich>=14.0.0
+
+# Date Utilities
+python-dateutil>=2.9.0
+
+# Progress Bars
+tqdm>=4.67.0
